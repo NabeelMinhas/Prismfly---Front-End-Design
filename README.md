@@ -1,68 +1,88 @@
-# Prismfly – Front End Developer Coding Challenge 💻
+# Prismfly Travel Showcase
 
+A responsive front-end implementation of the Prismfly travel showcase design using HTML, CSS, Vanilla JavaScript, and Slick Carousel.
 
-This challenge is designed to assess your skills and creativity in front end web development. In this challenge, you'll build a responsive/flexible web page component based on given design specifications.
-<br>
-<br>
-<hr style="height: 1px">
-<br>
+## Overview
 
-<div style="
-  background-color: #F1F1EF;
-  color: #37352F;
-  padding: 0.5rem 1rem;
-  border-radius: 8px;
-">
+This project recreates the supplied desktop and mobile mockups as a polished promotional section featuring three destinations:
 
-### Goal 🎯
+- Spain
+- Egypt
+- Portugal
 
-Below you will see a Figma design file. **Your task is to translate this design into a fully functional web page component using HTML, CSS, and Vanilla JavaScript.**
+The desktop experience uses a clean alternating split layout, while the mobile experience switches to a card-based carousel with pagination dots.
 
-</div>
-<br>
-<hr style="height: 1px">
+## Features
 
-### Things to Focus On 🛠️
+- Pixel-focused desktop layout matching the supplied design direction
+- Responsive mobile carousel powered by Slick
+- Consistent destination card styling across slides
+- Reusable typography, spacing, and color variables in CSS
+- Vanilla JavaScript initialization with no build step required
 
-- **Responsive Design**: Ensure that your component is responsive and displays correctly across different devices and screen sizes (desktop, tablet, and mobile). Consider both Chrome and Safari browsers. 
+## Tech Stack
 
-- **Functionality**: Implement any necessary interactivity or functionality according to the design. This might include animations and any other interactive elements. (This is especially important since the component you'll build is a slider/carousel.)
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- [Slick Carousel](https://kenwheeler.github.io/slick/)
+- Adobe Fonts via Typekit
 
-- **Technologies**: We are giving you the tools and frameworks to build the component. For the carousel, you will use `Slick`. Slick is already included in the `HTML` file, so there is no need to add any additional dependencies.
+## Project Structure
 
-- **Code Quality**: Write clean, human-readable, and easily maintainable code. Follow best practices for HTML, CSS, and JavaScript. Use appropriate naming conventions and comments where necessary.
-<br>
-<br>
-<hr style="height: 1px">
+```text
+.
+├── index.html
+├── css/
+│   └── index.css
+├── js/
+│   └── index.js
+└── assets/
+    ├── image1.png
+    ├── image2.png
+    └── image3.png
+```
 
-### How to Submit Your Work 🤓
+## Responsive Behavior
 
-Upload your code to a new GitHub repository. **Make sure the repo is public.** When you are finished, provide our team with the link and we'll review. 
-<br>
-<br>
-<hr style="height: 1px">
+### Desktop
 
-### Design File 🎨
+- Three stacked destination rows
+- Alternating image and content alignment
+- Edge-to-edge image blocks within each row
 
-You will find the design mockups for this challenge in [this Figma file](https://www.figma.com/file/WIBE9KLcuTjLBZ2tfIJVro/Untitled?type=design&node-id=2-85&mode=design&t=Xk0CJwU8xRUw4s9n-0). The mockups include designs for desktop and mobile views. You are expected to replicate this design as pixel perfect as possible.
+### Mobile
 
-`Figma file password: front-end-test-prismfly-&*#`
-<br>
-<br>
-<hr style="height: 1px">
+- Single-card carousel
+- Fixed outer gutters for consistent spacing
+- Shared card height across slides for a stable carousel experience
 
-### Timeframe ⏱️
+## How to Run
 
-Based on internal team performance, this challenge can be completed in `4 hours`. 
-<br>
-<br>
-If you need to spend more than 4 hours on this challenge, you might not be the right fit for us. However, if you need an extra hour to create a pixel perfect and clean code solution, of course we encourage you to submit your test! More time is okay if it produces higher quality work. Make sure to submit your completed project within the given timeframe, and let us know how many total hours you spent on the challenge.
-<br>
-<br>
-<hr style="height: 1px">
+You can open `index.html` directly in a browser, but a local server is recommended so external assets and carousel behavior load more reliably.
 
-### Have Questions? 🗒️
+### Option 1: Python server
 
-Feel free to reach out if you have any questions or need clarification on the requirements.
+```bash
+python3 -m http.server 4173
+```
 
-Good luck, and we look forward to seeing your submission!
+Then open:
+
+```text
+http://localhost:4173
+```
+
+### Option 2: VS Code / Cursor Live Server
+
+Run the project with any local static server and open the generated local URL.
+
+## Notes
+
+- The mobile carousel is initialized only on small screens.
+- Desktop and mobile layouts are intentionally separated so each view can closely follow the design.
+- Styling is organized to keep desktop adjustments isolated from mobile behavior.
+
+## Credits
+
+Design reference provided as part of the Prismfly front-end assessment.
